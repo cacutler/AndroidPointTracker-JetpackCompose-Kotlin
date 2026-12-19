@@ -6,7 +6,11 @@ plugins {
 }
 extensions.configure<ApplicationExtension> {
     namespace = "com.cacutler.cardgamepointtracker"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) {
+            minorApiLevel = 1
+        }
+    }
     defaultConfig {
         applicationId = "com.cacutler.cardgamepointtracker"
         minSdk = 24
